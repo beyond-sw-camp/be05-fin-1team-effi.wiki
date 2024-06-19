@@ -47,7 +47,7 @@ Controller & Service
 </details>
 </details>
 
-## 2.Category
+## 2. Category
 <details><summary>
 Controller & Service
 </summary>
