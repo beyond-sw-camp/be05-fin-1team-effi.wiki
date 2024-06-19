@@ -343,3 +343,198 @@ Test Code
 </details>
 </details>
 
+## 8. Search
+
+<details><summary>
+Controller & Service
+</summary> 
+
+### Controller
+- Result <br>
+<img width="273" alt="Result" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/58fbac02-c87b-4026-9bb4-3b2cde436adb">
+
+<details><summary>
+Test Code
+</summary> 
+- BeforeEach<br>
+<img width="577" alt="BeforeEach" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/c638f2c6-1225-45e0-b03f-16399c5690c8">
+<img width="757" alt="findAllDept" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/93dab935-53fd-499d-ac09-1a6ad719a494">
+<img width="950" alt="findByCategory" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/48ad0e27-215c-4ba0-961a-523dc50e5a40">
+<img width="674" alt="findByDeptId" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/3ab74f01-c02b-4494-aac0-908f3d770e85">
+<img width="927" alt="findByTag" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/0be33736-2a7d-4f8e-a439-251e2c6f48d8">
+<img width="927" alt="findBytitle" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/c37f5de3-6494-4fdd-897f-058555a48cea">
+</details>
+
+### Service
+- Result
+<img width="258" alt="Result" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/e9a7a49b-d3df-4797-bd2f-dbb431668eae">
+
+<details><summary>
+Test Code
+</summary> 
+- BeforeEach<br>
+<img width="681" alt="BeforeEach" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/993319f9-6829-407f-acca-a0cfd31014dc">
+<img width="933" alt="findByCategory" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/876e0f08-6eed-46fc-b73d-9fc6a6b65f9a">
+<img width="912" alt="findByTag" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/f340f62c-2848-46fe-8a6c-f86bcd8245e7">
+<img width="970" alt="findByTitle" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/86c75b38-c09b-4259-baef-6729dc0cf3fa">
+</details>
+</details>
+
+
+## 9. Tag
+
+<details><summary>
+Controller & Service
+</summary> 
+
+### Controller
+- Result <br>
+<img width="418" alt="Result" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/5fa7aeb2-3986-4587-8ce2-5fcb9f2bb181">
+<details><summary>
+Test Code
+</summary> 
+- BeforeEach<br>
+<img width="637" alt="BeforeEach" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/2ce011cb-a880-489d-9ec7-fe37734229cd">
+<img width="602" alt="addTag" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/850831df-caaf-4116-8fc8-18ff876c53a3">
+<img width="953" alt="addTaginSchedule" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/d7470b26-da04-409d-969a-2a2ada834e6f">
+<img width="778" alt="BeforeFun" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/6949d8bd-720c-4dd2-ba2b-3f87cdba4bdb">
+<img width="919" alt="deleteTag" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/a83337e2-60ff-4901-9b27-55b6c8e4c617">
+<img width="731" alt="findAll" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/c52133d0-73bc-406b-9edf-ef7aea650113">
+<img width="948" alt="findbyTagId" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/430283cf-5538-4318-9e24-579329ec0cbd">
+<img width="725" alt="findTagByScheduleId" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/77211b1b-7c7e-4cfa-a611-c14904430f7a">
+<img width="727" alt="findTagbyTagname" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/5b01a182-ec79-42d3-8ac9-ea4c5639e3d1">
+<img width="1027" alt="updateTag" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/d47c91a3-96b3-4c56-a57b-2ece1ece2ebe">
+
+</details>
+
+### Service
+- Result
+<img width="401" alt="Result" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/83c0a79d-bf5d-498a-98ae-8d6f2358db6d">
+
+<details><summary>
+Test Code
+</summary> 
+- BeforeEach<br>
+<img width="401" alt="BeforeEach" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/e55db36d-da20-4ccc-90bd-f233bebb6a05">
+<img width="709" alt="addTag" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/7f5177c3-52dd-4c15-bbcf-58ce2c450cb5">
+<img width="653" alt="beforeFun" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/800b7e61-57f8-4937-800a-3a7b22a70f5d">
+<img width="713" alt="findAll" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/d069eb2e-81b1-41e3-8f44-22ef75c674ef">
+<img width="626" alt="getTag" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/58f2ee27-6aa8-4c08-a210-dcac6888d8b5">
+<img width="600" alt="getTagId" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/90cbc79c-3b6b-4f67-a1f3-cf841af43835">
+<img width="626" alt="getTagName" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/b5233315-51aa-4efe-888a-c5cf52d5fd56">
+
+</details>
+</details>
+
+## 10. TagSchedule
+
+<details><summary>
+Service
+</summary> 
+
+### Service
+- Result <br>
+<img width="403" alt="Result" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/039ae04e-08b7-46ad-9853-cd731147b7cb">
+<details><summary>
+Test Code
+</summary> 
+- BeforeEach<br>
+<img width="446" alt="BeforeEach" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/0170355c-876a-4cac-9e80-16d4de1d2872">
+<img width="756" alt="addTagschedule" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/c24575a0-9017-4c9c-b1c7-f0ea15b38fcf">
+<img width="756" alt="deleteTag" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/35fd0ff3-14fc-4fab-8eec-18ab9b575023">
+<img width="1016" alt="finds-tbytagId ScheduleId" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/08744b01-b2dd-4149-b5ff-9c21e6340c8f">
+<img width="940" alt="findSchedulebytagId" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/c9a9ea71-84d6-4940-ae1e-72a01787ce0a">
+<img width="756" alt="findt-sbyt-sId" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/2fe9dc9b-8f69-4400-9361-4ceed6ba4e5a">
+<img width="756" alt="findTagbyTagId" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/afee8bff-cdca-4906-92c4-6b0dd9dcaf16">
+<img width="855" alt="findTagIdbyScheduleId" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/d102e075-7be4-41a4-8d5c-3a79950edb63">
+<img width="779" alt="settupfun" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/f44592a7-7ece-4622-8961-7cb1e3c0165b">
+
+</details>
+</details>
+
+## 11. Timezone
+
+<details><summary>
+Controller & Service
+</summary> 
+
+### Controller
+- Result <br>
+<img width="454" alt="Result" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/24d0b541-6dd6-430d-9589-52ef4e206848">
+<details><summary>
+Test Code
+</summary> 
+- BeforeEach<br>
+<img width="569" alt="BeforeEach" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/9ae4ee61-6884-43a0-a0e9-2771da91995a">
+<img width="758" alt="addTimezone" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/02a34dd6-012f-4a65-820f-471a748b0c39">
+<img width="758" alt="addTimezone-fail" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/ab8cdf7c-2499-48d5-8a1d-16b03756ec33">
+<img width="725" alt="delete" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/febdd697-4923-464a-bc3b-01fc0ae8811c">
+<img width="758" alt="findAll" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/812f5e9a-40b0-4b8d-a9a8-7e21c7fa10f8">
+<img width="652" alt="findAll-fail" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/6b078046-7e86-4493-b05f-c2e8fa44e15c">
+<img width="754" alt="findbyId" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/1434df18-e57e-4f7c-944f-3a7981314006">
+<img width="803" alt="update" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/3b8d08f2-c6d3-4510-b61c-25edfa176f0d">
+<img width="827" alt="update-fail" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/41d78a42-5699-44e4-818e-2c0a08dfd9aa">
+</details>
+
+### Service
+- Result
+<img width="376" alt="Result" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/de949ef0-954e-4b99-9c24-f28dc56963ac">
+
+<details><summary>
+Test Code
+</summary> 
+- BeforeEach<br>
+<img width="385" alt="BeforeEach" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/22788527-1438-4832-b602-0cdbe6317f24">
+<img width="722" alt="addTimezone" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/a56b36c9-4cf5-47fc-8361-978ee0faba16">
+<img width="881" alt="delete" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/1268ec12-9334-45bb-b915-a927e0bd3cd3">
+<img width="722" alt="findAll" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/de29e2ce-b154-452f-8fc4-d323abb143bc">
+<img width="722" alt="findbyId" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/a1b8265a-aaac-4c68-874b-87475ca2a70b">
+<img width="801" alt="update" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/5bda96d4-ed97-418e-94f7-5aea4553071f">
+
+</details>
+</details>
+
+
+## 12. TimezoneEmp
+
+<details><summary>
+Controller & Service
+</summary> 
+
+### Controller
+- Result <br>
+<img width="495" alt="Result" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/3e8c7bb0-b312-4457-a8ab-d067e28d336f">
+
+<details><summary>
+Test Code
+</summary> 
+- BeforeEach<br>
+<img width="609" alt="BeforeEach" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/33e2fb90-9c2d-4bf7-8a12-416caf956a2f">
+<img width="877" alt="addForEmp" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/39a37de3-d375-431a-912e-d3aef1c1333a">
+<img width="785" alt="addForEmp-fail" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/6ff81dcc-5e7a-4f99-9fe1-862c86084041">
+<img width="770" alt="delete" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/6a950b2a-71ae-401e-a075-dc4c0b8af168">
+<img width="783" alt="delete-fail" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/cf9995ba-9c54-4ada-ab9b-3dcba3e60524">
+<img width="896" alt="findAll" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/7db293a5-5ec9-460a-97d9-87509b05d082">
+<img width="820" alt="update" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/9749edff-a18d-4c3c-9b10-6a2eb0d4b3e0">
+<img width="820" alt="update-fail" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/0f53bd24-5603-4122-a4ba-6639d12a183c">
+
+</details>
+
+### Service
+- Result
+<img width="524" alt="Result" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/2b3c59b3-1e7c-4462-aa40-009391f2c43c">
+
+<details><summary>
+Test Code
+</summary> 
+- BeforeEach<br>
+<img width="424" alt="BeforeEach" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/90f94f50-e5d9-42bd-bad4-eb4c2f0df177">
+<img width="892" alt="addTimezoneForEmp" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/949e4436-a3a6-431b-b631-ab4c4fcf22b9">
+<img width="799" alt="addTimezoneForEmp-fail" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/d211c700-de60-40e0-985f-7ea143d003b9">
+<img width="793" alt="delete" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/5c25fc25-6d81-4e95-b376-b44de7838793">
+<img width="997" alt="delete-fail" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/a25a6454-bb41-4c82-86ff-df0a9b6e9486">
+<img width="968" alt="update" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/a2690724-4493-49da-9f62-f89555b3b25b">
+
+</details>
+</details>
+
