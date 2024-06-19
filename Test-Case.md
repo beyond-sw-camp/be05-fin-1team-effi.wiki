@@ -244,3 +244,45 @@ Test Code
 <img width="809" alt="findByScheduleId" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/5ad83eae-3366-44f9-951e-1e830e18b661">
 </details>
 </details>
+
+## 6. Routine
+
+<details><summary>
+Controller & Service
+</summary> 
+
+### Controller
+- Result <br>
+<img width="344" alt="Result" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/6a61c42a-afdf-4667-b637-6b52b5c68353">
+
+<details><summary>
+Test Code
+</summary> 
+- BeforeEach<br>
+<img width="836" alt="BeforeEach" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/9a3f779b-05cc-49c1-a5dc-59927f95f636">
+<img width="600" alt="addRoutine" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/a2faa5f6-d699-4dda-9703-89b208e661b9">
+<img width="878" alt="AddRoutine update-error" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/b8329231-178c-4d5b-afb6-4280be0b0b42">
+<img width="544" alt="AddRoutine update-invaildSchedule" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/7a68b469-2791-4ef7-95dd-7dee77f264d7">
+<img width="737" alt="DeleteRoutine" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/6eeaceb2-b157-4664-9085-712f9df68399">
+<img width="652" alt="FindByRoutineId" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/ec44b9d1-7cc4-46ce-aea8-116190400d40">
+<img width="765" alt="updateRoutine" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/a12fba5a-72d1-4882-99f5-272d78a808fb">
+</details>
+
+### Service
+- Result
+<img width="261" alt="Result" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/0ae81989-eb8a-4413-af0c-b0d7e8e34852">
+
+<details><summary>
+Test Code
+</summary> 
+- BeforeAll<br>
+<img width="895" alt="BeforeAll" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/371c7b9d-1803-41fc-acc8-934cec8b2398">
+<img width="733" alt="addRoutine" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/d2568fde-36ea-4731-8c08-737660c8e598">
+<img width="750" alt="deleteRoutine" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/fc695d96-a8de-4c2c-955f-d1ecc951fefc">
+<img width="733" alt="findRoutineByRoutineId" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/c8a47861-403f-4377-90b2-02e8b4682fb4">
+<img width="906" alt="findScheduleByRoutineId" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/c6bf77d9-cd76-42eb-81e3-c83459a3343b">
+<img width="738" alt="findScheduleByRoutineId-fail" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/2e516ee8-288f-4cdc-b155-9ccda679ca02">
+<img width="738" alt="updateRoutine" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/f444a0d8-d2fc-4d17-b467-65d9ad63aea1">
+<img width="738" alt="updateRoutine-fail" src="https://github.com/beyond-sw-camp/be05-fin-1team-effi/assets/74529390/a805202b-fc51-4f12-8a46-70ba7af288b5">
+</details>
+</details>
